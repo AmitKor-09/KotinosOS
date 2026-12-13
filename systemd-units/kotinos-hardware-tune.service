@@ -1,6 +1,6 @@
 [Unit]
 Description=KotinosOS hardware auto-tuning
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 # Writes its fingerprint and decision log under /var, so /var must be the real
 # mount rather than the directory the real one is about to cover.

@@ -1,6 +1,6 @@
 [Unit]
 Description=Keep the vault disconnected
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 # Must run before anything a user could interact with, so the vault is never
 # reachable during a normal session.

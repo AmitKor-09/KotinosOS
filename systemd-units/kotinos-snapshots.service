@@ -1,6 +1,6 @@
 [Unit]
 Description=KotinosOS snapshot configuration
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 # Registering a snapper config creates .snapshots inside /var, so /var must be
 # the real mount before this runs.

@@ -1,6 +1,6 @@
 [Unit]
 Description=KotinosOS disk housekeeping
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 RequiresMountsFor=/var
 After=local-fs.target

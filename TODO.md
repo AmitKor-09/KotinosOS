@@ -35,7 +35,7 @@ Legend: `[x]` done · `[ ]` open · `[~]` in progress
 
 - [x] Name chosen: **KotinosOS** (olive wreath of the ancient Olympic Games)
 - [x] Logo added (`branding/kotinos-logo.png`) and shown in README
-- [x] Repository live at `BroJustLeaveMeAlone/KotinosOS`
+- [x] Repository live at `AmitKor-09/KotinosOS`
 - [x] README written (vision, architecture, build steps, roadmap)
 - [x] LF line endings enforced (`.gitattributes`) — CRLF would break shebangs and unit files inside the image
 - [x] **BOM guard in `Containerfile`** — a UTF-8 BOM before a shebang stops the kernel finding the interpreter, and the script still works under `bash script.sh`, so the breakage hides. Editing on Windows introduces BOMs easily; the build now fails on one

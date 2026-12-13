@@ -24,7 +24,7 @@ Division of labor:
 - **Claude sets up** environment, toolchain, and infrastructure — WSL, podman, Hyper-V, CI wiring.
 - **You author the project code** — `Containerfile`, disk config, build scripts — with review and technical input.
 
-**Repository:** https://github.com/BroJustLeaveMeAlone/KotinosOS
+**Repository:** https://github.com/AmitKor-09/KotinosOS
 
 ---
 

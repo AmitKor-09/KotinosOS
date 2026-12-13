@@ -1,6 +1,6 @@
 [Unit]
 Description=Follow the time of day with the wallpaper
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 [Timer]
 # Hourly is enough: the phases are hours long, and the script exits immediately

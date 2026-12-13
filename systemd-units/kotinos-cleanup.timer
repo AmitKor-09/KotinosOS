@@ -1,6 +1,6 @@
 [Unit]
 Description=Run KotinosOS disk housekeeping periodically
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 [Timer]
 # Hourly is frequent enough to catch a disk filling up before anything fails,

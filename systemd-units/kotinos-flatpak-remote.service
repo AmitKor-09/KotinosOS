@@ -1,6 +1,6 @@
 [Unit]
 Description=Register the app source for this user's Flatpak installation
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 # A USER unit, not a system one, and that is the whole point.
 #

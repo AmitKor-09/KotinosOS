@@ -1,6 +1,6 @@
 [Unit]
 Description=Protect irreplaceable files in the vault
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 RequiresMountsFor=/var
 After=local-fs.target

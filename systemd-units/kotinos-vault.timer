@@ -1,6 +1,6 @@
 [Unit]
 Description=Protect irreplaceable files regularly
-Documentation=https://github.com/BroJustLeaveMeAlone/KotinosOS
+Documentation=https://github.com/AmitKor-09/KotinosOS
 
 [Timer]
 # Daily. The vault is the deep tier -- snapshots already cover "I deleted
